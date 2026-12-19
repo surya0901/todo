@@ -1,5 +1,7 @@
 # To do
 
+**[Live demo](https://surya0901.github.io/todo/)**
+
 A to-do list in plain JavaScript: add, edit, reorder, filter, undo. No framework and no build step.
 
 <img src="docs/todo.png" alt="The list with two of five tasks done" width="560" />
